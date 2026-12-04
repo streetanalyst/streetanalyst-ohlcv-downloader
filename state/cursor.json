@@ -4,20 +4,9 @@
     "BKH"
   ],
   "cycle": 5,
-  "last_run_utc": "2026-12-03T17:27:31Z",
-  "full_refused_utc": "2026-11-26T23:58:43Z",
+  "last_run_utc": "2026-12-04T22:42:31Z",
+  "full_refused_utc": "2026-12-04T22:42:31Z",
   "history": [
-    {
-      "run_utc": "2026-11-03T21:13:50Z",
-      "landed": 25,
-      "failed": 1,
-      "api_calls": 26,
-      "stop_reason": "daily_limit",
-      "outputsize": "compact",
-      "full_fallback": false,
-      "bq_rows_staged": 26275,
-      "bq_rows_merged": 150
-    },
     {
       "run_utc": "2026-11-04T21:27:56Z",
       "landed": 25,
@@ -334,6 +323,17 @@
       "stop_reason": "daily_limit",
       "outputsize": "compact",
       "full_fallback": false,
+      "bq_rows_staged": 33753,
+      "bq_rows_merged": 0
+    },
+    {
+      "run_utc": "2026-12-04T22:42:31Z",
+      "landed": 0,
+      "failed": 1,
+      "api_calls": 2,
+      "stop_reason": "daily_limit",
+      "outputsize": "compact",
+      "full_fallback": true,
       "bq_rows_staged": 33753,
       "bq_rows_merged": 0
     }
