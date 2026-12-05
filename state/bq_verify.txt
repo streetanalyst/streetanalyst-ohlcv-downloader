@@ -1,4 +1,4 @@
-2026-12-04T22:42:31Z
+2026-12-05T22:27:08Z
 daily_ohlcv: {'rows_total': 35163, 'symbols': 298, 'min_date': datetime.date(2026, 5, 12), 'max_date': datetime.date(2026, 11, 18)}
 duplicates (symbol,trade_date): 0
 coverage BEHIND: 274
